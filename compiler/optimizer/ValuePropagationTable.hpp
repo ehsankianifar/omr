@@ -18,6 +18,7 @@
  *
  * SPDX-License-Identifier: EPL-2.0 OR Apache-2.0 OR GPL-2.0-only WITH Classpath-exception-2.0 OR GPL-2.0-only WITH OpenJDK-assembly-exception-1.0
  *******************************************************************************/
+// Assisted-by: IBM Bob
 
 #ifndef VALUEPROPAGATIONTABLE_INCL
 #define VALUEPROPAGATIONTABLE_INCL
@@ -680,6 +681,8 @@ TR::Node *constrainLongBitCount(OMR::ValuePropagation *vp, TR::Node *node);
 #define vmbitswapVPHandler constrainChildren
 #define vbyteswapVPHandler constrainChildren
 #define vmbyteswapVPHandler constrainChildren
+#define vrearrangeVPHandler constrainChildren
+#define vmrearrangeVPHandler constrainChildren
 #define vcompressbitsVPHandler constrainChildren
 #define vmcompressbitsVPHandler constrainChildren
 #define vexpandbitsVPHandler constrainChildren

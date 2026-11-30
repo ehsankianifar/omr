@@ -18,6 +18,7 @@
  *
  * SPDX-License-Identifier: EPL-2.0 OR Apache-2.0 OR GPL-2.0-only WITH Classpath-exception-2.0 OR GPL-2.0-only WITH OpenJDK-assembly-exception-1.0
  *******************************************************************************/
+// Assisted-by: IBM Bob
 
 #ifndef OMR_SIMPLIFIERTABLE_ENUM_INCL
 #define OMR_SIMPLIFIERTABLE_ENUM_INCL
@@ -544,6 +545,8 @@
 #define vmbitswapSimplifierHandler dftSimplifier
 #define vbyteswapSimplifierHandler dftSimplifier
 #define vmbyteswapSimplifierHandler dftSimplifier
+#define vrearrangeSimplifierHandler dftSimplifier
+#define vmrearrangeSimplifierHandler dftSimplifier
 #define vcompressbitsSimplifierHandler dftSimplifier
 #define vmcompressbitsSimplifierHandler dftSimplifier
 #define vexpandbitsSimplifierHandler dftSimplifier

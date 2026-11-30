@@ -18,6 +18,8 @@
  *
  * SPDX-License-Identifier: EPL-2.0 OR Apache-2.0 OR GPL-2.0-only WITH Classpath-exception-2.0 OR GPL-2.0-only WITH OpenJDK-assembly-exception-1.0
  *******************************************************************************/
+// Assisted-by: IBM Bob
+
 VECTOR_OPERATION_MACRO(\
    /* .operation               = */ mAnyTrue, \
    /* .name                    = */ "mAnyTrue", \
@@ -1337,6 +1339,22 @@ VECTOR_OPERATION_MACRO(\
                                     on each element */ \
 )
 VECTOR_OPERATION_MACRO(\
+   /* .operation               = */ vrearrange, \
+   /* .name                    = */ "vrearrange", \
+   /* .properties1             = */ 0, \
+   /* .properties2             = */ ILProp2::ValueNumberShare | ILProp2::SupportedForPRE, \
+   /* .properties3             = */ 0, \
+   /* .properties4             = */ 0, \
+   /* .dataType                = */ TR::NoType, \
+   /* .typeProperties          = */ ILTypeProp::VectorResult, \
+   /* .childProperties         = */ TWO_SAME_CHILD(ILChildProp::UnspecifiedChildType), \
+   /* .swapChildrenOperation   = */ TR::vBadOperation, \
+   /* .reverseBranchOperation  = */ TR::vBadOperation, \
+   /* .booleanCompareOpCode    = */ TR::BadILOp, \
+   /* .ifCompareOpCode         = */ TR::BadILOp, \
+   /* .description             =    vector rearrange: permute lanes of first vector according to shuffle indexes in second vector */ \
+)
+VECTOR_OPERATION_MACRO(\
    /* .operation               = */ vcompressbits, \
    /* .name                    = */ "vcompressbits", \
    /* .properties1             = */ 0, \
@@ -1965,6 +1983,22 @@ VECTOR_OPERATION_MACRO(\
    /* .booleanCompareOpCode    = */ TR::BadILOp, \
    /* .ifCompareOpCode         = */ TR::BadILOp, \
    /* .description             =    vector lanewise reverse bytes with mask */ \
+)
+VECTOR_OPERATION_MACRO(\
+   /* .operation               = */ vmrearrange, \
+   /* .name                    = */ "vmrearrange", \
+   /* .properties1             = */ ILProp1::VectorMasked, \
+   /* .properties2             = */ ILProp2::ValueNumberShare | ILProp2::SupportedForPRE, \
+   /* .properties3             = */ 0, \
+   /* .properties4             = */ 0, \
+   /* .dataType                = */ TR::NoType, \
+   /* .typeProperties          = */ ILTypeProp::VectorResult, \
+   /* .childProperties         = */ TWO_SAME_CHILD(ILChildProp::UnspecifiedChildType), \
+   /* .swapChildrenOperation   = */ TR::vBadOperation, \
+   /* .reverseBranchOperation  = */ TR::vBadOperation, \
+   /* .booleanCompareOpCode    = */ TR::BadILOp, \
+   /* .ifCompareOpCode         = */ TR::BadILOp, \
+   /* .description             =    vector rearrange with mask */ \
 )
 VECTOR_OPERATION_MACRO(\
    /* .operation               = */ vmcompressbits, \

@@ -18,6 +18,7 @@
  *
  * SPDX-License-Identifier: EPL-2.0 OR Apache-2.0 OR GPL-2.0-only WITH Classpath-exception-2.0 OR GPL-2.0-only WITH OpenJDK-assembly-exception-1.0
  *******************************************************************************/
+// Assisted-by: IBM Bob
 
 #ifndef OMR_ARM_TREE_EVALUATOR_INCL
 #define OMR_ARM_TREE_EVALUATOR_INCL
@@ -433,6 +434,8 @@ public:
     static TR::Register *vmcompressbitsEvaluator(TR::Node *node, TR::CodeGenerator *cg);
     static TR::Register *vexpandbitsEvaluator(TR::Node *node, TR::CodeGenerator *cg);
     static TR::Register *vmexpandbitsEvaluator(TR::Node *node, TR::CodeGenerator *cg);
+    static TR::Register *vrearrangeEvaluator(TR::Node *node, TR::CodeGenerator *cg);
+    static TR::Register *vmrearrangeEvaluator(TR::Node *node, TR::CodeGenerator *cg);
 
     static TR::Register *f2iuEvaluator(TR::Node *node, TR::CodeGenerator *cg);
     static TR::Register *f2luEvaluator(TR::Node *node, TR::CodeGenerator *cg);
